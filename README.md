@@ -17,6 +17,7 @@ I build LLM applications end to end: agent and document-extraction pipelines in 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [nextAI](https://github.com/Jason-Li11037/nextAI) | Chat with your PDFs by text or voice: answers grounded in the document (RAG) plus live web-search answers through an MCP tool server | React 19, Express 5, LangChain, OpenAI, MCP |
+| [stock-daily](https://github.com/Jason-Li11037/stock-daily) | Claude Code plugin for a rule-based daily stock workflow: the LLM gathers market data and writes the analysis, a tested Python CLI does every calculation, and all trades live in a private git ledger that reconciles to the broker | Claude Code plugin, MCP, Python, pytest, GitHub Actions |
 | [DeliverFood](https://github.com/Jason-Li11037/deliverfood) | Full-stack food ordering app with session-based auth, per-user cart caching and Docker packaging | Spring Boot 4, Spring Security, PostgreSQL, React |
 | [microSpotify](https://github.com/Jason-Li11037/microSpotify) | Spotify-style Android app (in progress) with MVVM and a Ktor backend | Kotlin, Jetpack Compose, Hilt, Retrofit, Ktor |
 
