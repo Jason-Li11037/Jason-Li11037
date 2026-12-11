@@ -1,8 +1,8 @@
-### Hi, I'm Jason (Chengyi) Li 👋
+### Hi there! This is Jason (Chengyi) Li 👋
 
 **AI Engineer · LLM applications & full-stack development** · New York, NY
 
-I build LLM applications end to end: agent and document-extraction pipelines in Python and FastAPI, React and TypeScript front ends, PostgreSQL data layers, and containerized deployment. I'm completing my M.S. in Biostatistics & Data Science at Cornell (Weill Cornell Medicine) in December 2026 and am looking for **AI engineering and forward-deployed engineering roles starting January 2027**.
+I build LLM applications end to end: agent and document-extraction pipelines in Python and FastAPI, React and TypeScript front ends, PostgreSQL data layers, and containerized deployment. I just finished my M.S. in Biostatistics & Data Science at Cornell (Weill Cornell Medicine) in December 14th 2026, and am looking for **AI engineering and forward-deployed engineering roles starting January 2027**.
 
 #### What I'm building now
 
